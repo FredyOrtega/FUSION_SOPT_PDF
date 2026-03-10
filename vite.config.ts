@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
   return {
-    base: '/FUSION/',
+    base: '/FUSION_SOPT_PDF/',
     server: {
       port: 3000,
       host: '0.0.0.0',
